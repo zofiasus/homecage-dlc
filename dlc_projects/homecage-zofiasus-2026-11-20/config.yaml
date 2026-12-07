@@ -26,6 +26,10 @@ video_sets:
   : crop: 0, 1200, 0, 500
   ? /Users/zofiasus/Documents/homecage-dlc/dlc_projects/homecage-zofiasus-2026-11-20/videos/1695368175639_000287_ISOFEMALEGr2baseline.mp4
   : crop: 0, 1200, 0, 500
+  ? /Users/zofiasus/Documents/homecage-dlc/dlc_projects/homecage-zofiasus-2026-11-20/videos/1686650679571_000280_MALEGr1CD1BASELINE.mp4
+  : crop: 0, 1200, 0, 500
+  ? /Users/zofiasus/Documents/homecage-dlc/dlc_projects/homecage-zofiasus-2026-11-20/videos/1686650679571_000281_MALEGr1CD1BASELINE.mp4
+  : crop: 0, 1200, 0, 500
 bodyparts: MULTI!
 individuals:
 - mouse1
