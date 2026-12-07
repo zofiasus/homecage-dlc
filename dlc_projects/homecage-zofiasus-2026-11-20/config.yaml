@@ -64,7 +64,7 @@ colormap: rainbow
 
 # Training,Evaluation and Analysis configuration
 TrainingFraction:
-- 0.95
+- 0.9
 iteration: 0
 default_net_type: resnet_50
 default_augmenter: albumentations
